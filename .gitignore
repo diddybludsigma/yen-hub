@@ -1,0 +1,6 @@
+# Only the files named below are published. Everything else in this folder stays on this computer.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/game_list.lua
