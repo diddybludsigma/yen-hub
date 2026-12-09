@@ -18,4 +18,5 @@ return {
 	[7529591378] = { Name = "Practical Basketball", File = "https://api.luarmor.net/files/v4/loaders/b57181dfb0c181ba06dd538976d0da5d.lua" },
 	[8172250815] = { Name = "STAND OUT", File = "https://api.luarmor.net/files/v4/loaders/25eb6e31d5c9b821819a62fe0a3d319a.lua" },
 	[10773025436] = { Name = "Link Start", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/linkstart-obfuscated.lua" },
+	[127888232241302] = { Name = "Anime Pixel Legends", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/apl-obfuscated.lua" },
 }
