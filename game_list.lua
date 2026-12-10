@@ -19,4 +19,5 @@ return {
 	[8172250815] = { Name = "STAND OUT", File = "https://api.luarmor.net/files/v4/loaders/25eb6e31d5c9b821819a62fe0a3d319a.lua" },
 	[10773025436] = { Name = "Link Start", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/linkstart-obfuscated.lua" },
 	[127888232241302] = { Name = "Anime Pixel Legends", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/apl-obfuscated.lua" },
+	[2202352383] = { Name = "Super Power Training Simulator", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/spts-obfuscated.lua" },
 }
