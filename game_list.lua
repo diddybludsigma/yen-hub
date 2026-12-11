@@ -22,4 +22,5 @@ return {
 	[2202352383] = { Name = "Super Power Training Simulator", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/spts-obfuscated.lua" },
 	[125149437999491] = { Name = "RoSiege [BETA]", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/rosiege-obfuscated.lua" },
 	[70803400418867] = { Name = "Wreck the Nexus", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/boba-obfuscated.lua" },
+	[99091426940506] = { Name = "Wreck the Nexus", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/boba-obfuscated.lua" },
 }
