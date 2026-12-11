@@ -20,10 +20,6 @@ return {
 	[10773025436] = { Name = "Link Start", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/linkstart-obfuscated.lua" },
 	[127888232241302] = { Name = "Anime Pixel Legends", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/apl-obfuscated.lua" },
 	[2202352383] = { Name = "Super Power Training Simulator", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/spts-obfuscated.lua" },
-
 	[125149437999491] = { Name = "RoSiege [BETA]", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/rosiege-obfuscated.lua" },
-
-	-- LoL: Wreck the Nexus (internal "Boba"), listed under both its lobby and match-server places.
 	[70803400418867] = { Name = "Wreck the Nexus", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/boba-obfuscated.lua" },
-	[99091426940506] = { Name = "Wreck the Nexus", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/boba-obfuscated.lua" },
 }
