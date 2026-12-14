@@ -24,4 +24,5 @@ return {
 	[70803400418867] = { Name = "Wreck the Nexus", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/boba-obfuscated.lua" },
 	[99091426940506] = { Name = "Wreck the Nexus", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/boba-obfuscated.lua" },
 	[1537690962] = { Name = "Bee Swarm Simulator", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/bss-obfuscated.lua" },
+	[10779272649] = { Name = "Ninja Civilization", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/nciv-obfuscated.lua" },
 }
