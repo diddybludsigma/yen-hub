@@ -26,4 +26,5 @@ return {
 	[1537690962] = { Name = "Bee Swarm Simulator", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/bss-obfuscated.lua" },
 	[10779272649] = { Name = "Ninja Civilization", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/nciv-obfuscated.lua" },
 	[9936837729] = { Name = "Anímon", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/animon-obfuscated.lua" },
+	[5750914919] = { Name = "Fisch", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/fisch-obfuscated.lua" },
 }
