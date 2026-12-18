@@ -28,4 +28,5 @@ return {
 	[9936837729] = { Name = "Anímon", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/animon-obfuscated.lua" },
 	[5750914919] = { Name = "Fisch", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/fisch-obfuscated.lua" },
 	[10771959469] = { Name = "CALAMITY", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/calamity-obfuscated.lua" },
+	[10112019404] = { Name = "KILLSTREAK", File = "https://raw.githubusercontent.com/diddybludsigma/yen-hub/refs/heads/main/killstreak-obfuscated.lua" },
 }
